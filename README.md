@@ -20,7 +20,7 @@
 
 ### About
 
-I'm **Roberthus Sebastian Siagian** (**Robert**)—a Full-Stack Software Engineer with ~2 years of experience shipping production web applications in the TypeScript ecosystem.
+I'm **Robert Siagian** (**betsky**)—a Full-Stack Software Engineer with ~2 years of experience shipping production web applications in the TypeScript ecosystem.
 
 I enjoy working across the entire stack: crafting clean, responsive interfaces on the frontend while designing dependable, type-safe architectures on the backend. Most of my experience revolves around multi-branch and multi-tenant platforms where data integrity, access control, and predictable performance actually matter.
 
